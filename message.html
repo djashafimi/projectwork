@@ -1,0 +1,157 @@
+Rules
+========
+1) We can write JS expressions inside curly brackets
+	function Welcome(){
+		name="scope"
+		return{
+		 <div>Hello {scope}</div>
+		}
+	}
+	export default Welcome;
+2) The html code must be wrapped in one top level element
+	<div>
+	   <h1>Welcome</h1>
+	   <ul>
+		<li>home</li>
+		<li>about</li>
+		<li>contact</li>
+	   </ul>
+	</div>
+  using fragments
+  ----------------
+      <>
+	<h1>Welcome</h1>
+	<ul>
+		<li>home</li>
+		<li>about</li>
+		<li>contact</li>
+	   </ul>
+      </>
+3) Elements should be closed
+      Html empty elements should be closed using self closing element
+
+4) Use attribute className instead of class in JSX
+	eg: <div className="demo">
+5) Commands in JSX
+      {/*..............*/}
+
+
+eg)  let x=10;
+     const pi=3.14;
+
+2) Arrow function
+	let variable_name=()=>{
+		console.log("Hello")
+	}
+ Arrow function different way of creating functions in JS. Besides a short syntax, they offer advantages when it comes to keep the scope of the keyword
+
+3)Classes
+	 class Student{
+	   constructor(name,place){
+		this.name=name
+		this.place=place
+	   }
+	   getStudent(){
+		document.write("Name: "+this.name+"</br>")
+		document.write("Place: "+this.place+"</br>")
+	   }
+	}
+	n=prompt("Enter the name")
+	p=prompt("Enter the place")
+	obj=new Student(n,p)
+	obj.getStudent()
+
+4) Ternary operator
+	let sum=condition? True statement : false statement
+	Ternary operator is also called conditional operator. It is an alternate to the if-	else statement
+	The operator has 3 parameters. A condition followed by the queston mark the expression 	to be executed if the condition is true
+
+	eg:
+		let a=10;
+		let b=20;
+		let c=(a<b) ? "10 is less than 20":"10 is greater 20"
+5) Spread operator(...)
+	The spread operators allows you to pull elements out of an array or pull the property 	out of an object
+	eg: const n1=[1,2,3]
+	    const n2=[4,5,6]
+	    const n3=[...n1,...n2]
+
+6) Rest operator(...)
+	Eg: function Student(name,...details){
+		document.write(name)
+		document.write(details)
+
+	    }
+	    Student("Anu",{id:1,place:"tvm"})
+
+7) Destructuring 
+	That allows us to extract multiple piece of data from an array or object and assign 	them to their variable
+	eg: const a=[1,2,3]
+	    const[one,two,three]=a
+	    console.log(one)
+8)Modules
+	Export
+	export const name="Anu"
+		or
+	const name="Anu"
+	const place="Tvm"
+	export {name}
+	exoprt {place}
+
+	To import 
+	In index.js -> import {name} from './person.js';
+
+	Default export
+	const message=()={
+		const name="Anu";
+		return name;
+	}
+	export default message
+		or
+	export default const message=()=>{
+		const name="Anu";
+		return name;
+	}
+	In index.js
+	import message from './person.js'
+	</message>
+
+Components
+	Components are independent and reusable bits of code.
+
+
+
+function Welcome(){
+   return(
+	<div>
+		Welcome to my Website
+	</div>
+   )
+}
+export default Welcome;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
